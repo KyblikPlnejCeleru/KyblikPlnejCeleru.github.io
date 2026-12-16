@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roman (KyblikPlnejCeleru) – student, vývojář a tvůrce projektů. Podívej se na moje projekty.">
+  <meta name="color-scheme" content="dark">
+  <title>Roman | KyblikPlnejCeleru</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🥬%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Domů">
+      <span class="brand-icon">🥬</span>
+      <span class="brand-text">KyblikPlnejCeleru</span>
+    </a>
+    <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="#o-mne">O mně</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#dovednosti">Dovednosti</a>
+      <a href="#kontakt" class="nav-cta">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-label="Úvod">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">student · vývojář · ucebna 28</span>
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-name">Roman</span>
+            <span class="hero-alias">aka <span class="accent">KyblikPlnejCeleru</span></span>
+          </h1>
+          <p class="hero-lead">
+            Ahoj. Jsem Roman, student z Česka, kterého baví programování a tvorba věcí, co dávají smysl (a občas i věcí, co dávají smysl jen mně). 
+            Nejvíc si rozumím s <strong>Javou</strong>, ale nebojím se webu, skriptů ani 3D experimentů.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projekty">
+              <span>Moje projekty</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/KyblikPlnejCeleru" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+              <span>GitHub profil</span>
+            </a>
+          </div>
+          <ul class="hero-stats" aria-label="Rychlé statistiky">
+            <li>
+              <span class="stat-value" id="stat-repos">24</span>
+              <span class="stat-label">veřejných repozitářů</span>
+            </li>
+            <li>
+              <span class="stat-value">Java</span>
+              <span class="stat-label">oblíbený jazyk</span>
+            </li>
+            <li>
+              <span class="stat-value">CZ</span>
+              <span class="stat-label">základna</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="window-title">roman@ucebna-28:~</span>
+            </div>
+            <div class="profile-card-body">
+              <div class="avatar-wrap">
+                <img class="avatar" src="https://avatars.githubusercontent.com/u/246265325?v=4" alt="Profilová fotka KyblikPlnejCeleru" width="160" height="160" loading="eager">
+                <span class="avatar-badge" title="locked in">🥬</span>
+              </div>
+              <div class="profile-meta">
+                <p class="profile-name">GOLUB</p>
+                <p class="profile-handle">@KyblikPlnejCeleru</p>
+              </div>
+              <div class="terminal-block" aria-label="Terminálový úvod">
+                <p><span class="prompt">$</span> <span class="cmd">whoami</span></p>
+                <p class="out">roman, student &amp; builder</p>
+                <p><span class="prompt">$</span> <span class="cmd">cat focus.txt</span></p>
+                <p class="out">Java, web, školní i vlastní projekty</p>
+                <p><span class="prompt">$</span> <span class="cmd">echo $STATUS</span></p>
+                <p class="out accent">locked in <span class="cursor" aria-hidden="true">_</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#o-mne" aria-label="Posunout dolů">
+        <span>scroll</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+    <!-- O MNE -->
+    <section class="section" id="o-mne" aria-labelledby="o-mne-heading">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="section-kicker">01 / o mně</p>
+          <h2 class="section-title" id="o-mne-heading">Kdo jsem?</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">
+              Jsem <strong>Roman</strong> (na GitHubu <strong>KyblikPlnejCeleru</strong>). Studuju, programuju a učím se tím, že věci prostě stavím.
+            </p>
+            <p>
+              Mám nejradši Javu a projekty, kde si můžu promyslet logiku od začátku do konce. Kromě toho dělám i webovky, menší nástroje a školní projekty. 
+              Baví mě, když něco funguje, vypadá dobře a dává smysl i pro někoho jiného než pro mě.
+            </p>
+            <p>
+              Tuhle stránku jsem si udělal jako místo, kde můžu ukázat, co dělám — bez zbytečného kecání navíc.
+            </p>
+            <div class="about-tags">
+              <span class="tag">☕ Java</span>
+              <span class="tag">🌐 Web</span>
+              <span class="tag">🧪 Experimenty</span>
+              <span class="tag">🎓 Školní projekty</span>
+              <span class="tag">🔧 Nástroje</span>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="info-card">
+              <span class="info-icon">📍</span>
+              <div>
+                <p class="info-label">Kde</p>
+                <p class="info-value">Česko (učebna 15 / 28 energy)</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">🎯</span>
+              <div>
+                <p class="info-label">Zaměření</p>
+                <p class="info-value">Java, web, praktické projekty</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">🤝</span>
+              <div>
+                <p class="info-label">Tým</p>
+                <p class="info-value">BAGETO ZROUT ROMEK STUDIOS</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">🧠</span>
+              <div>
+                <p class="info-label">Přístup</p>
+                <p class="info-value">Učit se praxí, shipovat, zlepšovat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJEKTY -->
+    <section class="section section-alt" id="projekty" aria-labelledby="projekty-heading">
+      <div class="section-inner">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="section-kicker">02 / projekty</p>
+            <h2 class="section-title" id="projekty-heading">Co jsem dělal</h2>
+            <p class="section-lead">Výběr veřejných projektů z mého GitHubu. Od Java appek po weby a malé nástroje.</p>
+          </div>
+          <div class="filter-bar" aria-label="Filtr projektů">
+            <button class="filter-btn active" data-filter="all">Vše</button>
+            <button class="filter-btn" data-filter="Java">Java</button>
+            <button class="filter-btn" data-filter="Web">Web</button>
+            <button class="filter-btn" data-filter="Other">Ostatní</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- StudyFlashCards -->
+          <article class="project-card" data-category="Java">
+            <div class="project-top">
+              <div class="project-icon">🃏</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/StudyFlashCards" target="_blank" rel="noopener noreferrer" aria-label="StudyFlashCards na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">Java / Desktop</p>
+            <h3 class="project-title">StudyFlashCards</h3>
+            <p class="project-desc">Desktopová aplikace na učení pomocí kartiček. Postavená v Javě (Swing + Gson), zaměřená na jednoduché a praktické opakování.</p>
+            <div class="project-meta">
+              <span class="pill pill-java">Java</span>
+              <span class="meta-star" title="1 hvězdička">★ 1</span>
+            </div>
+          </article>
+
+          <!-- 3d-modely -->
+          <article class="project-card" data-category="Web">
+            <div class="project-top">
+              <div class="project-icon">🧊</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/3d-modely" target="_blank" rel="noopener noreferrer" aria-label="3d-modely na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">Web / 3D</p>
+            <h3 class="project-title">3D modely</h3>
+            <p class="project-desc">Interaktivní 3D scény z Blenderu ve Three.js — dřevěná brána s obloukem a low-poly props. Experiment s přenosem 3D do webu.</p>
+            <div class="project-meta">
+              <span class="pill pill-js">JavaScript</span>
+              <span class="pill pill-muted">Three.js</span>
+            </div>
+          </article>
+
+          <!-- spse-jecna-kalendar -->
+          <article class="project-card" data-category="Web">
+            <div class="project-top">
+              <div class="project-icon">📅</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/spse-jecna-kalendar" target="_blank" rel="noopener noreferrer" aria-label="SPŠE Ječná kalendář na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">Web / Nástroj</p>
+            <h3 class="project-title">SPŠE Ječná kalendář</h3>
+            <p class="project-desc">Kalendář testů a úkolů pro SPŠE Ječná. Statický web napojený na GitHub Actions a Groq pro automatizaci.</p>
+            <div class="project-meta">
+              <span class="pill pill-js">JavaScript</span>
+              <span class="pill pill-muted">Automation</span>
+            </div>
+          </article>
+
+          <!-- osobni-stranka -->
+          <article class="project-card" data-category="Web">
+            <div class="project-top">
+              <div class="project-icon">👤</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/osobni-stranka" target="_blank" rel="noopener noreferrer" aria-label="Osobní stránka na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">Web</p>
+            <h3 class="project-title">Osobní stránka</h3>
+            <p class="project-desc">Osobní webová stránka se zaměřením na přístupnost. Čistý přístup k prezentaci obsahu a struktuře.</p>
+            <div class="project-meta">
+              <span class="pill pill-css">CSS</span>
+              <span class="pill pill-muted">A11y</span>
+            </div>
+          </article>
+
+          <!-- Anomalie -->
+          <article class="project-card" data-category="Other">
+            <div class="project-top">
+              <div class="project-icon">🔍</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/Anomalie-HledaniRozdilu" target="_blank" rel="noopener noreferrer" aria-label="Anomalie-HledaniRozdilu na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">Desktop / Game</p>
+            <h3 class="project-title">Anomalie – Hledání rozdílů</h3>
+            <p class="project-desc">Projekt v C# zaměřený na hledání rozdílů / anomálií. Školní/experimentální práce s jiným jazykovým ekosystémem.</p>
+            <div class="project-meta">
+              <span class="pill pill-cs">C#</span>
+            </div>
+          </article>
+
+          <!-- meow -->
+          <article class="project-card" data-category="Other">
+            <div class="project-top">
+              <div class="project-icon">🐱</div>
+              <div class="project-links">
+                <a class="icon-link" href="https://github.com/KyblikPlnejCeleru/meow" target="_blank" rel="noopener noreferrer" aria-label="meow na GitHubu">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-label">CLI / Fun</p>
+            <h3 class="project-title">meow</h3>
+            <p class="project-desc">Malý terminálový nástroj, který mňouká. 12 ASCII koček, náhodné barvy, hlášky a zvuky. Protože proč ne.</p>
+            <div class="project-meta">
+              <span class="pill pill-shell">Shell</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-more">
+          <p class="projects-more-text">Tohle je jen výběr. Na GitHubu najdeš dalších <span id="more-count">18+</span> repozitářů (školní práce, experimenty i menší věci).</p>
+          <a class="btn btn-ghost" href="https://github.com/KyblikPlnejCeleru?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span>Zobrazit všechny repozitáře</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- DOVEDNOSTI -->
+    <section class="section" id="dovednosti" aria-labelledby="dovednosti-heading">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="section-kicker">03 / dovednosti</p>
+          <h2 class="section-title" id="dovednosti-heading">S čím pracuju</h2>
+          <p class="section-lead">Nejsem „expert na všechno“. Tohle je stack, ve kterém se reálně pohybuju a stavím projekty.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="skill-group-title">
+              <span class="skill-group-dot" style="--dot:#f89820"></span>
+              Jazyky
+            </h3>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Java</span><span class="skill-note">hlavní jazyk</span></li>
+              <li class="skill-item"><span class="skill-name">JavaScript</span><span class="skill-note">web / interaktivita</span></li>
+              <li class="skill-item"><span class="skill-name">HTML &amp; CSS</span><span class="skill-note">struktura a styl</span></li>
+              <li class="skill-item"><span class="skill-name">C#</span><span class="skill-note">školní / menší projekty</span></li>
+              <li class="skill-item"><span class="skill-name">Shell</span><span class="skill-note">základy, skripty</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">
+              <span class="skill-group-dot" style="--dot:#7ee787"></span>
+              Nástroje
+            </h3>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Git &amp; GitHub</span><span class="skill-note">verzování, Pages</span></li>
+              <li class="skill-item"><span class="skill-name">Maven</span><span class="skill-note">Java build</span></li>
+              <li class="skill-item"><span class="skill-name">VS Code / IDE</span><span class="skill-note">denní provoz</span></li>
+              <li class="skill-item"><span class="skill-name">Linux</span><span class="skill-note">uživatelská zkušenost</span></li>
+              <li class="skill-item"><span class="skill-name">GitHub Actions</span><span class="skill-note">základní automatizace</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">
+              <span class="skill-group-dot" style="--dot:#a78bfa"></span>
+              Co mě baví
+            </h3>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Desktop appky</span><span class="skill-note">Swing, logika</span></li>
+              <li class="skill-item"><span class="skill-name">Webové stránky</span><span class="skill-note">osobní / školní</span></li>
+              <li class="skill-item"><span class="skill-name">3D na webu</span><span class="skill-note">Three.js experimenty</span></li>
+              <li class="skill-item"><span class="skill-name">Užitečné nástroje</span><span class="skill-note">věci, co šetří čas</span></li>
+              <li class="skill-item"><span class="skill-name">Učení se nových věcí</span><span class="skill-note">hlavně praxí</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section section-alt" id="kontakt" aria-labelledby="kontakt-heading">
+      <div class="section-inner contact-inner">
+        <div class="section-head">
+          <p class="section-kicker">04 / kontakt</p>
+          <h2 class="section-title" id="kontakt-heading">Ozvi se</h2>
+          <p class="section-lead">Nejrychleji mě najdeš na GitHubu. Když chceš vidět kód, projekty nebo spolupráci, je to správné místo.</p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-main">
+            <p class="contact-big">Chceš se podívat na můj kód nebo něco probrat?</p>
+            <p class="contact-sub">Všechno veřejné najdeš na profilu. Repozitáře jsou otevřené, stačí si vybrat.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://github.com/KyblikPlnejCeleru" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+                <span>github.com/KyblikPlnejCeleru</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-side">
+            <a class="contact-link" href="https://github.com/KyblikPlnejCeleru?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-label">Repozitáře</span>
+              <span class="contact-link-value">všechny projekty →</span>
+            </a>
+            <a class="contact-link" href="https://github.com/KyblikPlnejCeleru/StudyFlashCards" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-label">Pinned projekt</span>
+              <span class="contact-link-value">StudyFlashCards →</span>
+            </a>
+            <a class="contact-link" href="https://github.com/KyblikPlnejCeleru/KyblikPlnejCeleru" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-label">Profil README</span>
+              <span class="contact-link-value">zdrojový chaos →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand"><span class="accent">🥬</span> KyblikPlnejCeleru</p>
+        <p class="footer-note">Postaveno jednoduše. Hostováno na GitHub Pages.</p>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/KyblikPlnejCeleru" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.455-1.185-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.302.098-2.714 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96a9.39 9.39 0 0 1 2.504.345c1.909-1.327 2.748-1.052 2.748-1.052.546 1.412.202 2.454.1 2.714.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+        </a>
+        <p class="footer-copy">© <span id="year"></span> Roman</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
